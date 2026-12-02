@@ -1,0 +1,100 @@
+[
+  {
+    "label": "Frente",
+    "file": "assets/vista-01.webp",
+    "source": "IMG_0001.JPG",
+    "anchorX": 0.5,
+    "azimuth": 0.0
+  },
+  {
+    "label": "Tres cuartos derecho",
+    "file": "assets/vista-02.webp",
+    "source": "IMG_0002.JPG",
+    "anchorX": 0.5,
+    "azimuth": -18.502
+  },
+  {
+    "label": "Perfil derecho abierto",
+    "file": "assets/vista-03.webp",
+    "source": "IMG_0003.JPG",
+    "anchorX": 0.5,
+    "azimuth": -53.357
+  },
+  {
+    "label": "Perfil derecho",
+    "file": "assets/vista-05.webp",
+    "source": "IMG_0005.JPG",
+    "anchorX": 0.5,
+    "azimuth": -70.312
+  },
+  {
+    "label": "Perfil derecho",
+    "file": "assets/vista-04.webp",
+    "source": "IMG_0004.JPG",
+    "anchorX": 0.5,
+    "azimuth": -73.782
+  },
+  {
+    "label": "Lateral derecho",
+    "file": "assets/vista-06.webp",
+    "source": "IMG_0006.JPG",
+    "anchorX": 0.5,
+    "azimuth": -87.697
+  },
+  {
+    "label": "Dorso derecho",
+    "file": "assets/vista-07.webp",
+    "source": "IMG_0007.JPG",
+    "anchorX": 0.5,
+    "azimuth": -119.373
+  },
+  {
+    "label": "Dorso",
+    "file": "assets/vista-08.webp",
+    "source": "IMG_0008.JPG",
+    "anchorX": 0.5,
+    "azimuth": 170.015
+  },
+  {
+    "label": "Dorso izquierdo",
+    "file": "assets/vista-09.webp",
+    "source": "IMG_0009.JPG",
+    "anchorX": 0.5,
+    "azimuth": 133.017
+  },
+  {
+    "label": "Tres cuartos posterior izquierdo",
+    "file": "assets/vista-10.webp",
+    "source": "IMG_0010.JPG",
+    "anchorX": 0.5,
+    "azimuth": 110.16
+  },
+  {
+    "label": "Lateral izquierdo",
+    "file": "assets/vista-11.webp",
+    "source": "IMG_0011.JPG",
+    "anchorX": 0.5,
+    "azimuth": 102.608
+  },
+  {
+    "label": "Perfil izquierdo",
+    "file": "assets/vista-12.webp",
+    "source": "IMG_0012.JPG",
+    "anchorX": 0.5,
+    "azimuth": 84.525
+  },
+  {
+    "label": "Tres cuartos izquierdo",
+    "file": "assets/vista-13.webp",
+    "source": "IMG_0013.JPG",
+    "anchorX": 0.5,
+    "azimuth": 52.601
+  },
+  {
+    "label": "Regreso al frente",
+    "file": "assets/vista-14.webp",
+    "source": "IMG_0014.JPG",
+    "anchorX": 0.5,
+    "azimuth": 27.137
+  }
+]

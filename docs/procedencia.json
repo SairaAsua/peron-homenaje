@@ -1,0 +1,13 @@
+{
+  "title": "Perón: busto fotográfico y avatar",
+  "original_photos": 14,
+  "model": "gaussian-splat",
+  "splats": 52555,
+  "source_version": "2026-11-03 v5",
+  "packaged_date": "2026-12-01",
+  "model_sha256": "c4c28ed0fea2d9ec94f6d7b9b6fe869711a88ea337a15ef5569f578e03e6592e",
+  "video_sha256": "4377114db1a068c4100585d0018ee663f1003616ba0271accf523a645d6736c6",
+  "voice": "synthetic, not archival recording",
+  "avatar_is_render_animation": true,
+  "physical_scale_known": false
+}

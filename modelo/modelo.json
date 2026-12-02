@@ -1,0 +1,57 @@
+{
+  "ready": true,
+  "label": "Volumen fotográfico · 14 vistas",
+  "note": "Reconstrucción fotográfica en revisión: conserva el color de las tomas. Los ángulos con poca cobertura y la base pueden presentar zonas difusas.",
+  "splat": "assets/busto-fotografico.ply",
+  "transform": {
+    "axes": [
+      [
+        0.3218187581947503,
+        0.03376345849659445,
+        0.9461990888519909
+      ],
+      [
+        -0.10957320599033063,
+        -0.9913208128614699,
+        0.0726413003509411
+      ],
+      [
+        0.9404394714190752,
+        -0.1270554007432341,
+        -0.31532606257489526
+      ]
+    ],
+    "center": [
+      -1.4377206455579128,
+      1.260154028601872,
+      3.5096701158593318
+    ],
+    "offset": [
+      0.9397262619351966,
+      0.8113933681048072,
+      -0.1874559626277082
+    ],
+    "scale": 0.5066396059177527
+  },
+  "front": [
+    0,
+    0,
+    1
+  ],
+  "initial_mode": "model",
+  "photos_aligned": 14,
+  "physical_scale_known": false,
+  "watertight": false,
+  "representation": "gaussian-splat",
+  "source_checkpoint": "export_4000.ply",
+  "training_resolution": 768,
+  "review_status": "private_experimental_review",
+  "originals_preserved": true,
+  "avatar_source": {
+    "same_reconstructed_bust": true,
+    "render_sha256": "ab597018cdf528aeb4d1d05bd3112882083160cd3baf81f4796f10ec6aee90b8",
+    "model_sha256": "c4c28ed0fea2d9ec94f6d7b9b6fe869711a88ea337a15ef5569f578e03e6592e",
+    "human_portrait_used": false,
+    "audio": "approved_synthetic8.4s"
+  }
+}

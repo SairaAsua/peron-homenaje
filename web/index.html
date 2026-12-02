@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perón · Estudio fotográfico 3D</title><link rel="icon" href="data:,">
+  <meta name="description" content="Visor privado del busto de Perón reconstruido en 3D a partir de catorce fotografías.">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/postprocessing/Pass.js":"./vendor/Pass.js"}}</script>
+</head>
+<body>
+  <header><a class="wordmark" href="#" aria-label="Inicio">ARCHIVO <span>DE UNA FORMA</span></a><span class="private"><i></i> Estudio privado</span></header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">01 / ESCULTURA · ESTUDIO FOTOGRÁFICO</p><h1>Perón<span>El busto, en 360°.</span></h1></div><p class="intro-note">La huella del tiempo, la expresión y el volumen.<br>Un recorrido alrededor de la pieza original.</p></section>
+    <nav class="experience-tabs" role="tablist" aria-label="Explorar el homenaje"><button id="bust-tab" role="tab" aria-selected="true" aria-controls="bust-panel" class="active">Busto 360°</button><button id="avatar-tab" role="tab" aria-selected="false" aria-controls="avatar-panel" tabindex="-1">Avatar</button></nav>
+    <div id="bust-panel" role="tabpanel" aria-labelledby="bust-tab">
+    <section class="workspace" aria-label="Explorador del busto">
+      <div class="stage-wrap">
+        <div class="stage-head"><div class="segmented" role="group" aria-label="Modo de exploración"><button id="model-mode" class="active" aria-pressed="true">Fotográfico 3D</button><button id="photo-mode" aria-pressed="false">Fotos originales</button></div><span id="view-counter">ÓRBITA LIBRE</span></div>
+        <div id="photo-stage" class="stage" hidden tabindex="0" aria-label="Vistas fotográficas del busto. Arrastrá o usá las flechas para cambiar de foto."><span class="stage-word" aria-hidden="true">PERÓN</span><div id="photo-layers"><img id="main-photo" class="photo-layer" src="assets/vista-01.webp" alt="Busto de Perón, vista frontal" draggable="false" data-index="0"></div><button class="arrow prev" aria-label="Vista anterior">←</button><button class="arrow next" aria-label="Vista siguiente">→</button></div>
+        <div id="model-stage" class="stage"><div id="webgl"></div><div id="model-message" role="status">Cargando reconstrucción…</div></div>
+        <div class="stage-footer"><span id="interaction-hint">Arrastrá para girar · Rueda o pellizco para acercar</span><button id="rotate" aria-pressed="false">↻ Girar</button><button id="reset">Restablecer vista</button><button id="fullscreen" aria-label="Abrir explorador en pantalla completa">⛶</button></div>
+      </div>
+      <aside><p class="eyebrow">LA PIEZA</p><h2>Una forma, todas sus caras.</h2><p>Arrastrá para rodear el busto y acercarte. Compará el volumen con las catorce fotografías de la pieza, ahora alineadas con un mismo eje.</p><dl><div><dt>Registro</dt><dd>14 vistas originales</dd></div><div><dt>Recorrido</dt><dd>Frente, perfiles y dorso</dd></div><div><dt>Modelo</dt><dd id="model-status">Reconstrucción en proceso</dd></div></dl><div class="model-note"><span class="note-mark">↗</span><p id="model-note">Esta versión fotográfica está en revisión. Los ángulos poco cubiertos pueden perder detalle; las fotos originales permiten comparar.</p></div><div class="model-options" hidden><label><input type="checkbox" id="wireframe"> Ver malla</label><label><input type="checkbox" id="points"> Ver puntos reconstruidos</label></div><a id="download-model" hidden download href="assets/busto.ply">Descargar modelo PLY ↗</a></aside>
+    </section>
+    <section class="views" aria-label="Elegir fotografía"><div class="views-heading"><p class="eyebrow">FOTOGRAFÍAS DE REFERENCIA</p><span>Recorrido con eje común</span></div><div id="filmstrip"></div></section>
+    </div>
+    <section id="avatar-panel" class="avatar-panel" role="tabpanel" aria-labelledby="avatar-tab" hidden>
+      <div class="avatar-screen"><video id="avatar-video" controls playsinline preload="none" poster="assets/avatar-poster.webp" aria-label="Prueba del avatar de Perón con voz sintética"><source src="assets/avatar-prueba.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><p class="avatar-caption">BUSTO 3D · VOZ SINTÉTICA</p></div>
+      <aside><p class="eyebrow">EL HOMENAJE</p><h2>Nuestro busto toma la palabra.</h2><p>Una vista de nuestro busto 3D, animada con la voz sintética que elegimos para esta prueba.</p><p class="avatar-transcript">«Esta es una prueba de voz sintética para el avatar. En un lugar de la Mancha, de cuyo nombre no quiero acordarme».</p><div class="model-note"><span class="note-mark">↗</span><p>Es un ensayo de animación digital. El texto incluye el comienzo de <em>Don Quijote de la Mancha</em>, de Miguel de Cervantes.</p></div><p class="avatar-source">Fuente: nuestro busto 3D, reconstruido a partir de las catorce fotografías de la pieza.</p></aside>
+    </section>
+    <footer><span>Estudio de un busto / Perón</span><span>Del registro a la forma.</span></footer>
+  </main><script type="module" src="app.js"></script>
+</body></html>
