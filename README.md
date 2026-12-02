@@ -37,13 +37,11 @@ Las fotos y los modelos originales de trabajo se conservaron. Este repositorio c
 
 ## Compartir con CompAII
 
-El repositorio es privado. Para que CompAII pueda acceder:
+El repositorio es público por indicación de Saira. CompAII y cualquier otra persona pueden consultar y descargar los archivos sin invitación:
 
-1. Entrar a **Settings → Collaborators → Add people**.
-2. Invitar la cuenta de GitHub que realmente use CompAII para leer repositorios. Si utiliza la cuenta de Nico, invitar esa cuenta.
-3. Una vez aceptada la invitación, pasarle el enlace del repositorio.
+https://github.com/SairaAsua/peron-homenaje
 
-El enlace por sí solo no otorga acceso. [Instrucciones oficiales de GitHub](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository).
+Para abrir el visor, descargar el ZIP, extraerlo y abrir `visor/Peron_360_y_avatar.html`. No hace falta iniciar sesión en GitHub para leer el repositorio o descargar sus archivos.
 
 ## Bibliotecas
 
